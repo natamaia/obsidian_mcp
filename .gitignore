@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local databases & vaults
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.obsidian-rag/
+obsidian/
+
+# Tests (not published)
+tests/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

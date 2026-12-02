@@ -1,0 +1,4 @@
+# obsidian-rag-mcp
+# Dependências para indexação TF-IDF e parsing de frontmatter YAML
+numpy>=1.24.0
+PyYAML>=6.0
